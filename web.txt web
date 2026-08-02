@@ -1,0 +1,21 @@
+finca-website/
+├── index.html
+├── about.html
+├── projects.html
+├── services.html
+├── contact.html
+├── css/
+│   ├── style.css
+│   ├── responsive.css
+│   └── animations.css
+├── js/
+│   ├── script.js
+│   └── gallery.js
+├── assets/
+│   ├── hero.jpg
+│   ├── about.jpg
+│   ├── project1.jpg
+│   ├── project2.jpg
+│   ├── project3.jpg
+│   └── logo.svg
+└── README.md
